@@ -1,0 +1,401 @@
+/* Style general */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf8ff;
+    color: #281b45;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navigation {
+    background-color: #30204d;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+}
+
+.navigation ul a:hover {
+    color: #d8c1ff;
+}
+
+button,
+.bouton {
+    background-color: #7042ad;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+button:hover,
+.bouton:hover {
+    background-color: #512d85;
+}
+
+/* Presentation */
+.accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #eadfff, #f9f5ff, #d8c3f5);
+}
+
+.photo {
+    width: 310px;
+    height: 310px;
+    border: 6px solid #c9a8f5;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.presentation {
+    max-width: 550px;
+}
+
+.bonjour {
+    font-size: 22px;
+}
+
+.presentation h1 {
+    font-size: 52px;
+    color: #281b45;
+    margin: 5px 0;
+}
+
+.presentation h2 {
+    color: #7042ad;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.presentation p {
+    margin-bottom: 20px;
+}
+
+/* Sections */
+.section {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.deux-colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.carte {
+    background-color: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px #4b287a12;
+}
+
+.carte h2 {
+    color: #4f327b;
+    margin-bottom: 20px;
+}
+
+.carte h3 {
+    margin-top: 10px;
+}
+
+/* Titres */
+.titre-section {
+    color: #4f327b;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+/* Competences */
+.competences {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.competence {
+    background-color: white;
+    padding: 22px 12px;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #4b287a12;
+}
+
+.icone {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    background-color: #f26b35;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+.css-icone {
+    background-color: #2878d0;
+}
+
+.js-icone {
+    background-color: #f0d52c;
+    color: #252525;
+}
+
+.sql-icone {
+    background-color: #7042ad;
+    font-size: 15px;
+}
+
+.plus-competences {
+    display: none;
+    background-color: #eee4fc;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.plus-competences p {
+    margin: 5px 0;
+}
+
+/* Projets */
+.projets {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.projet {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #4b287a12;
+}
+
+.projet img {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.projet h3 {
+    color: #382257;
+    margin-bottom: 8px;
+}
+
+.projet-info {
+    display: inline-block;
+    color: #7042ad;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* Contact */
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px #4b287a12;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9c8ef;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form .bouton {
+    align-self: flex-start;
+}
+
+#formMessage {
+    color: #39845b;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #30204d;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Retour en haut */
+#hautBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+    padding: 0;
+}
+
+/* Mode sombre */
+body.sombre {
+    background-color: #1d1830;
+    color: #f5efff;
+}
+
+body.sombre .carte,
+body.sombre .competence,
+body.sombre .projet,
+body.sombre .contact {
+    background-color: #302747;
+    color: #f5efff;
+}
+
+body.sombre .presentation h1,
+body.sombre .projet h3 {
+    color: #f5efff;
+}
+
+body.sombre .section h2 {
+    color: #d5baff;
+}
+
+body.sombre .accueil {
+    background: linear-gradient(120deg, #38294f, #241c36);
+}
+
+body.sombre .plus-competences {
+    background-color: #38294f;
+}
+
+body.sombre input,
+body.sombre textarea {
+    background-color: #211a33;
+    color: white;
+    border-color: #705b91;
+}
+
+/* Responsive pour telephone et tablette */
+@media (max-width: 850px) {
+
+    .navigation {
+        flex-direction: column;
+    }
+
+    .navigation ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .accueil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .deux-colonnes,
+    .projets,
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+    .competences {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .photo {
+        width: 230px;
+        height: 230px;
+    }
+
+    .presentation h1 {
+        font-size: 38px;
+    }
+
+    .projet {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .projet img {
+        width: 100%;
+        height: 170px;
+    }
+
+    .competences {
+        grid-template-columns: 1fr 1fr;
+    }
+}
