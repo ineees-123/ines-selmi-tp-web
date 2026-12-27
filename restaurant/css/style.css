@@ -1,1 +1,309 @@
+/* Style general */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #33271f;
+    background-color: #fffaf4;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background-color: #38271f;
+    color: white;
+}
+
+.navigation h2 {
+    color: #e8bd83;
+    font-family: Georgia, serif;
+}
+
+.navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: #e8bd83;
+}
+
+#menuBtn {
+    display: none;
+    background-color: transparent;
+    color: white;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* Boutons */
+.bouton {
+    display: inline-block;
+    background-color: #a66a3f;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.bouton:hover {
+    background-color: #75472b;
+}
+
+/* Accueil */
+.accueil {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.accueil-contenu {
+    max-width: 600px;
+}
+
+.accueil h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.accueil-contenu p {
+    margin-bottom: 20px;
+}
+
+.petit-titre {
+    color: #b77a4d;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* Sections */
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 25px;
+    text-align: center;
+}
+
+.section h2,
+.apropos h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Menu des plats */
+.plats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.carte {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #00000015;
+    transition: transform 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-7px);
+}
+
+.carte img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.plat-info {
+    padding: 20px;
+}
+
+.plat-info h3 {
+    color: #75472b;
+    margin-bottom: 10px;
+}
+
+.plat-info p {
+    color: #66584e;
+    margin-bottom: 15px;
+}
+
+.plat-info span {
+    color: #a66a3f;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* A propos */
+.apropos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 10%;
+    background-color: #f1e5d7;
+}
+
+.apropos-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.apropos-texte p {
+    margin-bottom: 18px;
+}
+
+/* Formulaire */
+#reservationForm {
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5c4b3;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#reservationMessage {
+    color: #39764d;
+    font-weight: bold;
+}
+
+/* Contact */
+.contact {
+    background-color: #38271f;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact h2 {
+    font-family: Georgia, serif;
+    color: #e8bd83;
+    margin-bottom: 25px;
+}
+
+.contact-infos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.contact-infos h3 {
+    color: #e8bd83;
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #241913;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Version tablette et telephone */
+@media (max-width: 800px) {
+
+    .navigation {
+        flex-wrap: wrap;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    .navigation ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .navigation ul.active {
+        display: flex;
+    }
+
+    .plats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .apropos {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .accueil h1 {
+        font-size: 32px;
+    }
+
+    .plats {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-infos {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .section {
+        padding: 45px 18px;
+    }
+
+}
