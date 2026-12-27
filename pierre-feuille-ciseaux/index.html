@@ -1,1 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="pierre-feuille-ciseaux.css">
+    <script src="pierre-feuille-ciseaux.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Rock Paper Scissors</h1>
+        <p>Un petit jeu pour tester ta chance !</p>
+    </header>
+
+    <main class="container">
+
+        <section class="game-box">
+
+            <h2>Choisis ton arme !</h2>
+            <p class="description">
+                Pierre, feuille ou ciseaux ?
+            </p>
+
+            <div class="choices">
+
+                <button class="choice" data-choice="pierre">
+                    <span>✊</span>
+                    <p>Pierre</p>
+                </button>
+
+                <button class="choice" data-choice="feuille">
+                    <span>✋</span>
+                    <p>Feuille</p>
+                </button>
+
+                <button class="choice" data-choice="ciseaux">
+                    <span>✌️</span>
+                    <p>Ciseaux</p>
+                </button>
+
+            </div>
+
+            <div class="results">
+
+                <div class="player-result">
+                    <h3>Toi</h3>
+                    <p id="player-choice">-</p>
+                </div>
+
+                <div class="computer-result">
+                    <h3>Ordinateur</h3>
+                    <p id="computer-choice">-</p>
+                </div>
+
+            </div>
+
+            <div class="message">
+                <h2 id="result-message">
+                    Fais ton premier choix !
+                </h2>
+            </div>
+
+            <div class="score">
+
+                <div>
+                    <p>Ton score</p>
+                    <h2 id="player-score">0</h2>
+                </div>
+
+                <div>
+                    <p>Score ordinateur</p>
+                    <h2 id="computer-score">0</h2>
+                </div>
+
+            </div>
+
+            <button id="reset-btn">
+                Recommencer
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Rock Paper Scissors</p>
+    </footer>
+
+</body>
+</html>
