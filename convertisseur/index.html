@@ -1,1 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Easy Convert - Convertisseur</title>
+
+    <link rel="stylesheet" href="convertisseur.css">
+    <script src="convertisseur.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Easy Convert</h1>
+        <p>Convertis tes unités facilement !</p>
+    </header>
+
+    <main class="container">
+
+        <section class="converter">
+
+            <h2>Convertisseur d'unités</h2>
+
+            <div class="form-group">
+                <label for="category">Catégorie</label>
+
+                <select id="category">
+                    <option value="length">Longueur</option>
+                    <option value="mass">Masse</option>
+                    <option value="temperature">Température</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="value">Valeur à convertir</label>
+
+                <input
+                    type="number"
+                    id="value"
+                    placeholder="Entre une valeur"
+                    step="any"
+                >
+            </div>
+
+            <div class="units">
+
+                <div class="form-group">
+                    <label for="from-unit">De</label>
+
+                    <select id="from-unit"></select>
+                </div>
+
+                <button id="swap-btn" type="button" aria-label="Inverser les unités">
+                    ⇄
+                </button>
+
+                <div class="form-group">
+                    <label for="to-unit">Vers</label>
+
+                    <select id="to-unit"></select>
+                </div>
+
+            </div>
+
+            <button id="convert-btn" type="button">
+                Convertir
+            </button>
+
+            <div class="result">
+                <p>Résultat :</p>
+                <h3 id="result">0</h3>
+            </div>
+
+            <p id="error-message"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Easy Convert</p>
+    </footer>
+
+</body>
+</html>
