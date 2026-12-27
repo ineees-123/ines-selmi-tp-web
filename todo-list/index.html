@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks - To-Do List</title>
+    <link rel="stylesheet" href="todo-list.css">
+    <script src="todo-list.js" defer></script>
+</head>
 
+<body>
+
+    <header>
+        <h1>My Tasks</h1>
+        <p>Organise tes journées, une tâche à la fois.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="task-box">
+
+            <h2>Ma liste de tâches</h2>
+            <p class="description">Note ce que tu dois faire aujourd'hui.</p>
+
+            <form id="task-form">
+                <label for="task-input">Nouvelle tâche</label>
+
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="Exemple : Réviser le JavaScript..."
+                    >
+                    <button type="submit">Ajouter +</button>
+                </div>
+            </form>
+
+            <p id="error-message"></p>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    Toutes
+                </button>
+
+                <button class="filter-btn" data-filter="active">
+                    Actives
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Terminées
+                </button>
+            </div>
+
+            <ul id="task-list">
+                <!-- Les tâches seront ajoutées ici avec JavaScript -->
+            </ul>
+
+            <div class="task-footer">
+                <p id="tasks-left">0 tâche restante</p>
+                <button id="clear-completed">Supprimer les tâches terminées</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Tasks - to-do list</p>
+    </footer>
+
+</body>
+</html>
