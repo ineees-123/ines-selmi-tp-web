@@ -1,1 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maison Délice | Restaurant</title>
+
+    <link rel="stylesheet" href="restaurant.css">
+    <script src="restaurant.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navigation">
+
+            <h2>Maison Délice</h2>
+
+            <button id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+
+            <ul id="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu-plats">Notre menu</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Accueil -->
+        <section class="accueil" id="accueil">
+
+            <div class="accueil-contenu">
+
+                <p class="petit-titre">BIENVENUE CHEZ NOUS</p>
+
+                <h1>Une expérience gourmande et inoubliable</h1>
+
+                <p>
+                    Découvrez une cuisine savoureuse, préparée avec
+                    des ingrédients frais et beaucoup de passion.
+                </p>
+
+                <a href="#menu-plats" class="bouton">
+                    Découvrir notre menu
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Menu -->
+        <section class="section" id="menu-plats">
+
+            <p class="petit-titre">NOS SPÉCIALITÉS</p>
+            <h2>Découvrez notre menu</h2>
+
+            <div class="plats">
+
+                <article class="carte">
+
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601"
+                         alt="Assiette de pâtes">
+
+                    <div class="plat-info">
+                        <h3>Pâtes à la crème</h3>
+                        <p>
+                            Des pâtes crémeuses avec du fromage
+                            et des ingrédients frais.
+                        </p>
+                        <span>18 DT</span>
+                    </div>
+
+                </article>
+
+                <article class="carte">
+
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                         alt="Hamburger avec frites">
+
+                    <div class="plat-info">
+                        <h3>Burger Maison</h3>
+                        <p>
+                            Un burger préparé avec une viande
+                            savoureuse et des légumes frais.
+                        </p>
+                        <span>22 DT</span>
+                    </div>
+
+                </article>
+
+                <article class="carte">
+
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591"
+                         alt="Pizza italienne">
+
+                    <div class="plat-info">
+                        <h3>Pizza Italienne</h3>
+                        <p>
+                            Une pizza traditionnelle avec tomate,
+                            mozzarella et basilic.
+                        </p>
+                        <span>20 DT</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- A propos -->
+        <section class="apropos" id="apropos">
+
+            <div class="apropos-image">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+                     alt="Table préparée dans un restaurant">
+            </div>
+
+            <div class="apropos-texte">
+
+                <p class="petit-titre">À PROPOS DE NOUS</p>
+
+                <h2>La passion du bon goût</h2>
+
+                <p>
+                    Maison Délice est un restaurant qui propose
+                    une cuisine variée dans une ambiance chaleureuse.
+                </p>
+
+                <p>
+                    Notre objectif est de partager de bons moments
+                    autour de plats préparés avec soin.
+                </p>
+
+                <a href="#reservation" class="bouton">
+                    Réserver une table
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Reservation -->
+        <section class="section" id="reservation">
+
+            <p class="petit-titre">VOTRE TABLE VOUS ATTEND</p>
+            <h2>Réservez votre table</h2>
+
+            <form id="reservationForm">
+
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom"
+                       placeholder="Votre nom" required>
+
+                <label for="date">Date de réservation</label>
+                <input type="date" id="date" required>
+
+                <label for="personnes">Nombre de personnes</label>
+                <select id="personnes" required>
+                    <option value="">Choisir le nombre</option>
+                    <option value="1">1 personne</option>
+                    <option value="2">2 personnes</option>
+                    <option value="3">3 personnes</option>
+                    <option value="4">4 personnes</option>
+                    <option value="5">5 personnes</option>
+                    <option value="6">6 personnes</option>
+                </select>
+
+                <button type="submit" class="bouton">
+                    Confirmer la réservation
+                </button>
+
+                <p id="reservationMessage"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+
+            <h2>Contactez-nous</h2>
+
+            <div class="contact-infos">
+
+                <div>
+                    <h3>📍 Adresse</h3>
+                    <p>La Manouba, Tunisie</p>
+                </div>
+
+                <div>
+                    <h3>🕒 Horaires</h3>
+                    <p>Tous les jours : 11h00 - 23h00</p>
+                </div>
+
+                <div>
+                    <h3>☎ Téléphone</h3>
+                    <p>Contact à compléter</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Maison Délice - Tous droits réservés</p>
+        <p>Un bon repas, un bon moment.</p>
+    </footer>
+
+</body>
+</html>
