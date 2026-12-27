@@ -1,1 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ff;
+    color: #302344;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    background-color: #58349a;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #e7dcff;
+}
+
+/* Main container */
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 45px auto;
+}
+
+/* Converter */
+
+.converter {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(88, 52, 154, 0.12);
+}
+
+.converter h2 {
+    text-align: center;
+    color: #58349a;
+    margin-bottom: 25px;
+}
+
+/* Form */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8c5fa;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: white;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #58349a;
+}
+
+/* Units */
+
+.units {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#swap-btn {
+    background-color: #eee5ff;
+    color: #58349a;
+    font-size: 25px;
+    padding: 8px 13px;
+    margin-bottom: 20px;
+}
+
+#swap-btn:hover {
+    background-color: #d8c5fa;
+}
+
+/* Convert button */
+
+#convert-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #58349a;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+#convert-btn:hover {
+    background-color: #402373;
+}
+
+/* Result */
+
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #f5f0ff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result p {
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.result h3 {
+    color: #58349a;
+    font-size: 28px;
+    overflow-wrap: anywhere;
+}
+
+#error-message {
+    color: #d33;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+    .converter {
+        padding: 20px;
+    }
+
+    .units {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    #swap-btn {
+        margin-bottom: 20px;
+        transform: rotate(90deg);
+    }
+}
